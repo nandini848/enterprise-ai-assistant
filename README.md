@@ -160,3 +160,37 @@ LinkedIn: Add your LinkedIn profile link here.
 
 
 
+\## Screenshots
+
+
+
+\### Register Page
+
+!\[Register](screenshots/register.png)
+
+
+
+\### Login Page
+
+!\[Login](screenshots/login.png)
+
+
+
+\### Upload Page
+
+!\[Upload](screenshots/upload.png)
+
+
+
+\### Chat Page
+
+!\[Chat](screenshots/chat.png)
+
+
+
+\### Swagger UI
+
+!\[Swagger](screenshots/swagger.png)
+
+
+
