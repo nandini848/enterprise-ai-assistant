@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose
+python-multipart
+langchain
+langchain-community
+langchain-ollama
+chromadb
+sentence-transformers
+pypdf
+huggingface-hub
+python-dotenv

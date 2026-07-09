@@ -1,0 +1,9 @@
+services:
+  enterprise-ai:
+    build: .
+    container_name: enterprise-ai-assistant
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./chroma_db:/app/chroma_db
