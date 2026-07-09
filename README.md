@@ -1,3 +1,17 @@
+\## 🚀 Deployment
+
+
+
+This project is deployed on AWS EC2 using Docker.
+
+
+
+🌐 Live URL: http://13.60.63.87:8000
+
+
+
+📄 API Documentation: http://13.60.63.87:8000/docs
+
 \# Enterprise AI Assistant
 
 
